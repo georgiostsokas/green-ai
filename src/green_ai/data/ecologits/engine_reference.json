@@ -1,7 +1,7 @@
 {
-  "reference": "EcoLogits 0.11.3",
+  "reference": "EcoLogits 0.12.0",
   "sha256": {
     "impacts/llm.py": "43428ade6b730b9a6f83adaf61025e4c91f0f6f2a29c63b4379f9712c6daad53",
-    "tracers/utils.py": "aee6ff9ac03a414fc289c57dc35caab55ab78ffaacd9b49776977ce407f37a67"
+    "tracers/utils.py": "a20f09a6453c1766aab8001adf392b5751e55bcfa3b0e63f34e784081ca7ba09"
   }
 }
