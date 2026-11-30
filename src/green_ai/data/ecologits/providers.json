@@ -1,5 +1,5 @@
 {
-  "_comment": "Provider datacenter assumptions reproduced from EcoLogits 0.11.3 (ecologits/tracers/utils.py, PROVIDER_CONFIG_MAP). Distributed under MPL-2.0, see LICENSE-MPL-2.0.",
+  "_comment": "Provider datacenter assumptions reproduced from EcoLogits 0.12.0 (ecologits/tracers/utils.py, PROVIDER_CONFIG_MAP). Distributed under MPL-2.0, see LICENSE-MPL-2.0.",
   "providers": {
     "anthropic": {
       "datacenter_location": "USA",
